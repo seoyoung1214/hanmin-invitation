@@ -1,0 +1,924 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>제3회 한민고등학교 Home Coming Day</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="제3회 Home Coming Day: 다시 우리 한민" />
+  <meta property="og:description" content="2027년 2월 20일 토요일, 한민고등학교 백마관에서 다시 만나요" />
+  <meta property="og:image" content="https://seoyoung1214.github.io/hanmin-invitation/logo.png" />
+  <meta property="og:url" content="https://seoyoung1214.github.io/hanmin-invitation/invitation/3rd.html" />
+  <meta name="description" content="제3회 한민고등학교 Home Coming Day 초대장 — 2027년 2월 20일 토요일, 한민고등학교 백마관" />
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold-dim:    #8a7145;
+      --gold-mid:    #c9a96e;
+      --gold-bright: #e8cc8a;
+      --gold-pale:   #f5e9c8;
+      --bg-deep:     #090909;
+      --bg-card:     #0e0e0e;
+      --bg-surface:  #141414;
+      --bg-lift:     #1a1a1a;
+      --border-dim:  #1e1e1e;
+      --border-mid:  #262620;
+      --text-head:   #f2ead8;
+      --text-body:   #b0a898;
+      --text-muted:  #6a6258;
+      --text-faint:  #4a4540;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg-deep);
+      color: var(--text-body);
+      font-family: 'Noto Sans KR', sans-serif;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 16px;
+      position: relative;
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='1'/%3E%3C/svg%3E");
+      opacity: 0.028;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    body::after {
+      content: '';
+      position: fixed;
+      top: -20vh;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 80vw;
+      height: 60vh;
+      background: radial-gradient(ellipse at center, rgba(201,169,110,0.045) 0%, transparent 70%);
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .card {
+      position: relative;
+      z-index: 1;
+      max-width: 460px;
+      width: 100%;
+      background: var(--bg-card);
+      border: 1px solid var(--border-dim);
+      border-radius: 1px;
+      overflow: hidden;
+      box-shadow:
+        0 0 0 1px rgba(201,169,110,0.06),
+        0 24px 80px rgba(0,0,0,0.7),
+        0 4px 20px rgba(0,0,0,0.5);
+      animation: cardReveal 1.6s cubic-bezier(0.16, 1, 0.3, 1) both;
+    }
+
+    @keyframes cardReveal {
+      from { opacity: 0; transform: translateY(40px) scale(0.99); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .top-accent-thick {
+      height: 2px;
+      background: linear-gradient(90deg,
+        transparent 0%,
+        rgba(201,169,110,0.3) 20%,
+        rgba(201,169,110,0.6) 50%,
+        rgba(201,169,110,0.3) 80%,
+        transparent 100%);
+    }
+
+    .top-accent {
+      height: 1px;
+      background: linear-gradient(90deg,
+        transparent 0%,
+        var(--gold-dim) 20%,
+        var(--gold-bright) 50%,
+        var(--gold-dim) 80%,
+        transparent 100%);
+      margin-bottom: 1px;
+    }
+
+    .header {
+      padding: 56px 44px 44px;
+      text-align: center;
+      position: relative;
+    }
+
+    .header::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 44px; right: 44px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-mid), transparent);
+    }
+
+    .emblem {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 36px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.3s both;
+    }
+
+    .badge-logo-img {
+      width: 64px;
+      height: auto;
+      display: block;
+    }
+
+    .school-name {
+      font-size: 9.5px;
+      font-weight: 400;
+      letter-spacing: 0.28em;
+      color: var(--gold-dim);
+      text-transform: uppercase;
+    }
+
+    .eyebrow-wrap {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      margin-bottom: 18px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.42s both;
+    }
+
+    .eyebrow-line {
+      width: 32px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--gold-dim));
+    }
+    .eyebrow-line.right {
+      background: linear-gradient(90deg, var(--gold-dim), transparent);
+    }
+
+    .eyebrow {
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-weight: 300;
+      font-size: 12px;
+      letter-spacing: 0.22em;
+      color: var(--gold-mid);
+      text-transform: uppercase;
+    }
+
+    .title {
+      font-family: 'Nanum Myeongjo', serif;
+      font-weight: 400;
+      font-size: 34px;
+      line-height: 1.45;
+      color: var(--text-head);
+      margin-bottom: 22px;
+      letter-spacing: 0.02em;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.52s both;
+    }
+
+    .tagline {
+      font-size: 12.5px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      line-height: 2;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.62s both;
+    }
+
+    .tagline em {
+      color: var(--gold-mid);
+      font-style: normal;
+      font-weight: 400;
+    }
+
+    .divider {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 0 44px;
+      margin: 36px 0;
+    }
+
+    .divider-line {
+      flex: 1;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, var(--border-mid));
+    }
+    .divider-line.right {
+      background: linear-gradient(90deg, var(--border-mid), transparent);
+    }
+
+    .divider-ornament {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    .diamond {
+      width: 4px;
+      height: 4px;
+      background: var(--gold-dim);
+      transform: rotate(45deg);
+    }
+    .diamond.sm {
+      width: 2.5px;
+      height: 2.5px;
+      opacity: 0.5;
+    }
+
+    .body {
+      padding: 0 44px 52px;
+    }
+
+    .section-label {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.26em;
+      color: var(--gold-dim);
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .intro-block {
+      margin-bottom: 36px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.68s both;
+    }
+
+    .intro-text {
+      font-size: 12.5px;
+      font-weight: 300;
+      color: var(--text-body);
+      line-height: 2;
+      letter-spacing: 0.02em;
+    }
+
+    .concept-block {
+      border: 1px solid var(--border-mid);
+      background: var(--bg-surface);
+      padding: 22px 20px;
+      text-align: center;
+      margin-bottom: 36px;
+      position: relative;
+      overflow: hidden;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.7s both;
+    }
+
+    .concept-block::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201,169,110,0.35), transparent);
+    }
+
+    .concept-label {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.26em;
+      color: var(--gold-dim);
+      text-transform: uppercase;
+      margin-bottom: 10px;
+    }
+
+    .concept-value {
+      font-family: 'Nanum Myeongjo', serif;
+      font-size: 17px;
+      font-weight: 400;
+      color: var(--gold-pale);
+      letter-spacing: 0.04em;
+      line-height: 1.7;
+    }
+
+    .date-block {
+      margin-bottom: 28px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.72s both;
+    }
+
+    .date-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 300;
+      color: var(--text-head);
+      letter-spacing: 0.08em;
+    }
+
+    .date-sub {
+      font-size: 10px;
+      font-weight: 300;
+      color: var(--gold-dim);
+      letter-spacing: 0.24em;
+      margin-top: 5px;
+      text-transform: uppercase;
+    }
+
+    .time-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      border: 1px solid var(--border-dim);
+      margin-bottom: 40px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.78s both;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .time-grid::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201,169,110,0.2), transparent);
+    }
+
+    .time-cell {
+      padding: 20px 14px 18px;
+      background: var(--bg-surface);
+      position: relative;
+    }
+
+    .time-cell + .time-cell {
+      border-left: 1px solid var(--border-dim);
+    }
+
+    .time-val {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 24px;
+      font-weight: 400;
+      color: var(--text-head);
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+
+    .time-lbl {
+      font-size: 9.5px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.14em;
+    }
+
+    .venue-block {
+      margin-bottom: 36px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.86s both;
+    }
+
+    .venue-name {
+      font-family: 'Noto Serif KR', serif;
+      font-size: 22px;
+      font-weight: 400;
+      color: var(--text-head);
+      margin-bottom: 10px;
+      letter-spacing: 0.02em;
+    }
+
+    .venue-address {
+      font-size: 13px;
+      font-weight: 300;
+      color: var(--text-body);
+      line-height: 1.8;
+      margin-bottom: 8px;
+    }
+
+    .venue-hint {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 11.5px;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .venue-hint::before {
+      content: '';
+      display: block;
+      width: 14px;
+      height: 1px;
+      background: var(--gold-dim);
+      opacity: 0.5;
+      flex-shrink: 0;
+    }
+
+    .map-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      margin-top: 16px;
+      padding: 10px 18px;
+      background: transparent;
+      border: 1px solid var(--border-mid);
+      border-radius: 1px;
+      font-size: 11.5px;
+      font-weight: 400;
+      color: var(--gold-mid);
+      text-decoration: none;
+      letter-spacing: 0.1em;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .map-btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(201,169,110,0.06) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .map-btn:hover { border-color: rgba(201,169,110,0.45); color: var(--gold-bright); }
+    .map-btn:hover::before { opacity: 1; }
+
+    .map-btn svg {
+      width: 12px;
+      height: 12px;
+      fill: currentColor;
+      opacity: 0.8;
+    }
+
+    .fee-block {
+      margin-bottom: 36px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.9s both;
+    }
+
+    .fee-value {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 28px;
+      font-weight: 300;
+      color: var(--text-head);
+      letter-spacing: 0.08em;
+      margin-bottom: 8px;
+    }
+
+    .fee-value span {
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 14px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .fee-note {
+      font-size: 11.5px;
+      font-weight: 300;
+      color: var(--text-muted);
+      line-height: 1.8;
+      margin-bottom: 16px;
+    }
+
+    .account-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      border: 1px solid var(--border-dim);
+      background: var(--bg-surface);
+      padding: 14px 16px;
+    }
+
+    .account-info {
+      min-width: 0;
+    }
+
+    .account-bank {
+      font-size: 10px;
+      font-weight: 300;
+      color: var(--gold-dim);
+      letter-spacing: 0.14em;
+      margin-bottom: 4px;
+    }
+
+    .account-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 17px;
+      font-weight: 400;
+      color: var(--text-head);
+      letter-spacing: 0.08em;
+    }
+
+    .account-holder {
+      font-size: 11px;
+      font-weight: 300;
+      color: var(--text-muted);
+      margin-top: 3px;
+    }
+
+    .copy-btn {
+      flex-shrink: 0;
+      padding: 8px 14px;
+      background: transparent;
+      border: 1px solid var(--border-mid);
+      border-radius: 1px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 10.5px;
+      font-weight: 400;
+      color: var(--gold-mid);
+      letter-spacing: 0.1em;
+      cursor: pointer;
+      transition: all 0.25s ease;
+    }
+
+    .copy-btn:hover { border-color: rgba(201,169,110,0.45); color: var(--gold-bright); }
+
+    .program-block {
+      margin-bottom: 36px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.94s both;
+    }
+
+    .program-item {
+      display: flex;
+      gap: 16px;
+      padding: 14px 0;
+      border-bottom: 1px solid #161616;
+      align-items: center;
+    }
+
+    .program-item:last-child { border-bottom: none; }
+
+    .program-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 18px;
+      font-weight: 400;
+      color: var(--gold-dim);
+      width: 22px;
+      flex-shrink: 0;
+      text-align: center;
+    }
+
+    .program-name {
+      font-size: 13px;
+      font-weight: 400;
+      color: #ccc4b4;
+      line-height: 1.5;
+    }
+
+    .transport-block {
+      margin-bottom: 36px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.98s both;
+    }
+
+    .transport-item {
+      display: flex;
+      gap: 14px;
+      padding: 15px 0;
+      border-bottom: 1px solid #161616;
+      align-items: flex-start;
+    }
+
+    .transport-item:last-child { border-bottom: none; }
+
+    .transport-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      background: var(--bg-surface);
+      border: 1px solid var(--border-dim);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 15px;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .transport-main {
+      font-size: 13px;
+      font-weight: 400;
+      color: #ccc4b4;
+      margin-bottom: 4px;
+      line-height: 1.5;
+    }
+
+    .transport-sub {
+      font-size: 11px;
+      font-weight: 300;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    .rsvp-block {
+      margin-top: 22px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 1.02s both;
+    }
+
+    .rsvp-btn {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 9px;
+      width: 100%;
+      padding: 16px 20px;
+      background: linear-gradient(135deg, rgba(201,169,110,0.14) 0%, rgba(201,169,110,0.06) 100%);
+      border: 1px solid rgba(201,169,110,0.45);
+      border-radius: 1px;
+      font-family: 'Noto Sans KR', sans-serif;
+      font-size: 13.5px;
+      font-weight: 400;
+      color: var(--gold-bright);
+      text-decoration: none;
+      letter-spacing: 0.14em;
+      transition: all 0.25s ease;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .rsvp-btn::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(201,169,110,0.12) 0%, transparent 60%);
+      opacity: 0;
+      transition: opacity 0.25s ease;
+    }
+
+    .rsvp-btn:hover {
+      border-color: var(--gold-mid);
+      color: var(--gold-pale);
+      transform: translateY(-1px);
+    }
+    .rsvp-btn:hover::before { opacity: 1; }
+
+    .rsvp-btn svg {
+      width: 14px;
+      height: 14px;
+      fill: currentColor;
+      opacity: 0.85;
+    }
+
+    .rsvp-hint {
+      margin-top: 12px;
+      text-align: center;
+      font-size: 11px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      line-height: 1.7;
+    }
+
+    .footer-note {
+      border-top: 1px solid var(--border-dim);
+      padding: 28px 44px;
+      text-align: center;
+      position: relative;
+    }
+
+    .footer-note::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 44px; right: 44px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201,169,110,0.12), transparent);
+    }
+
+    .footer-text {
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+      line-height: 1.9;
+    }
+
+    .contact-block {
+      border-top: 1px solid var(--border-dim);
+      padding: 32px 44px;
+    }
+
+    .contact-title {
+      font-size: 9.5px;
+      font-weight: 500;
+      letter-spacing: 0.26em;
+      color: var(--gold-dim);
+      text-transform: uppercase;
+      text-align: center;
+      margin-bottom: 8px;
+    }
+
+    .contact-desc {
+      font-size: 11.5px;
+      font-weight: 300;
+      color: var(--text-faint);
+      text-align: center;
+      margin-bottom: 20px;
+      line-height: 1.7;
+    }
+
+    .contact-item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 11px 0;
+      border-bottom: 1px solid #151515;
+    }
+
+    .contact-item:last-child { border-bottom: none; }
+
+    .contact-role {
+      font-size: 11.5px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.04em;
+    }
+
+    .contact-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 15px;
+      font-weight: 400;
+      color: var(--text-body);
+      letter-spacing: 0.06em;
+    }
+
+    .bottom-accent {
+      height: 1px;
+      background: linear-gradient(90deg,
+        transparent 0%,
+        var(--gold-dim) 20%,
+        rgba(201,169,110,0.4) 50%,
+        var(--gold-dim) 80%,
+        transparent 100%);
+      opacity: 0.4;
+    }
+
+    .credit {
+      padding: 16px 44px;
+      text-align: center;
+      border-top: 1px solid #141414;
+      position: relative;
+    }
+
+    .credit::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(201,169,110,0.07), transparent);
+    }
+
+    .credit-text {
+      font-size: 9.5px;
+      font-weight: 300;
+      color: #2e2b27;
+      letter-spacing: 0.16em;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 420px) {
+      .header { padding: 44px 28px 36px; }
+      .body { padding: 0 28px 44px; }
+      .divider { padding: 0 28px; }
+      .footer-note, .contact-block, .credit { padding-left: 28px; padding-right: 28px; }
+      .title { font-size: 28px; }
+      .time-val { font-size: 20px; }
+      .time-cell { padding: 16px 10px; }
+    }
+    .title { margin-bottom: 10px; }
+
+    .subtitle {
+      font-family: 'Nanum Myeongjo', serif;
+      font-size: 17px;
+      color: var(--gold-mid);
+      letter-spacing: 0.12em;
+      margin-bottom: 22px;
+      animation: fadeUp 1.1s cubic-bezier(0.16, 1, 0.3, 1) 0.57s both;
+    }
+
+    .tbd {
+      font-size: 12px;
+      font-weight: 300;
+      color: var(--text-muted);
+      letter-spacing: 0.02em;
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+    .date-block + .tbd { margin-top: -16px; }
+    .intro-text { text-align: center; }
+    /* ── 뒤로가기 ── */
+    .back-link {
+      position: absolute;
+      top: 18px;
+      left: 20px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 4px;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+    .back-link:hover { color: var(--gold-bright); }
+    .back-link svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; }
+  </style>
+</head>
+<body>
+<div class="card">
+  <div class="top-accent-thick"></div>
+  <div class="top-accent"></div>
+  <a class="back-link" href="../alumni/invitations.html" onclick="return goBack(this)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    초대장 목록
+  </a>
+
+  <div class="header">
+    <div class="emblem">
+      <img class="badge-logo-img" src="../logo.png" alt="한민고등학교 로고"/>
+      <span class="school-name">Hanmin High School</span>
+    </div>
+
+    <div class="eyebrow-wrap">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow">3rd Home Coming Day</span>
+      <div class="eyebrow-line right"></div>
+    </div>
+
+    <h1 class="title">제3회<br>Home Coming Day</h1>
+    <p class="subtitle">다시 우리 한민</p>
+
+    <p class="tagline">
+      우리가 함께 걸었던 그 교정으로,<br>
+      한민인들이 <em>다시 돌아옵니다</em>
+    </p>
+  </div>
+
+  <div class="divider">
+    <div class="divider-line"></div>
+    <div class="divider-ornament">
+      <div class="diamond sm"></div>
+      <div class="diamond"></div>
+      <div class="diamond sm"></div>
+    </div>
+    <div class="divider-line right"></div>
+  </div>
+
+  <div class="body">
+
+    <div class="intro-block">
+      <p class="intro-text">
+        이번 모임은 우리가 함께 지냈던 곳,<br>
+        <em style="color: var(--gold-mid); font-style: normal;">한민고등학교</em>에서 열립니다.<br>
+        그 시절의 추억을 다시 꺼내 보고, 지금 각자의 자리에서 살아가는 이야기를 함께 나누는 시간을 준비하고 있어요.<br>
+        익숙한 교정에서 반가운 얼굴들과 다시 만나요!
+      </p>
+    </div>
+
+    <p class="section-label">일정</p>
+    <div class="date-block">
+      <p class="date-value">2027. 02. 20</p>
+      <p class="date-sub">Saturday</p>
+    </div>
+    <p class="tbd">시간은 확정되는 대로 안내할게요.</p>
+
+    <div class="venue-block">
+      <p class="section-label">장소</p>
+      <p class="venue-name">한민고등학교 백마관</p>
+      <p class="venue-hint">찾아오는 길과 주차 안내는 추후 공지할게요.</p>
+    </div>
+
+    <div class="fee-block">
+      <p class="section-label">참가비</p>
+      <p class="tbd">참가비와 납부 방법은 추후 안내할게요.</p>
+    </div>
+
+    <div class="program-block">
+      <p class="section-label">진행 순서</p>
+      <p class="tbd">세부 프로그램은 준비 중이에요.</p>
+    </div>
+
+  </div>
+
+  <div class="footer-note">
+    <p class="footer-text">한민고등학교 동문 여러분을 초대합니다.<br>참석 신청 방법은 곧 안내해 드릴게요.</p>
+  </div>
+
+  <div class="bottom-accent"></div>
+  <div class="credit">
+    <p class="credit-text">© 2026 · Design &amp; Development by Seoyoung Kim</p>
+  </div>
+</div>
+<script>
+  /* 이 사이트 안에서 들어왔으면 이전 페이지로, 링크로 바로 들어왔으면 초대장 목록으로 */
+  function goBack(a) {
+    try {
+      if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+        history.back();
+        return false;
+      }
+    } catch (e) {}
+    return true;
+  }
+</script>
+</body>
+</html>

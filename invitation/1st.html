@@ -557,12 +557,34 @@
       .time-val { font-size: 20px; }
       .time-cell { padding: 16px 10px; }
     }
+    /* ── 뒤로가기 ── */
+    .back-link {
+      position: absolute;
+      top: 18px;
+      left: 20px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 4px;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+    .back-link:hover { color: var(--gold-bright); }
+    .back-link svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; }
   </style>
 </head>
 <body>
 <div class="card">
   <div class="top-accent-thick"></div>
   <div class="top-accent"></div>
+  <a class="back-link" href="../alumni/invitations.html" onclick="return goBack(this)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    초대장 목록
+  </a>
 
   <div class="header">
     <div class="emblem">
@@ -676,5 +698,17 @@
     <p class="credit-text">© 2026 · Design & Development by Seoyoung Kim</p>
   </div>
 </div>
+<script>
+  /* 이 사이트 안에서 들어왔으면 이전 페이지로, 링크로 바로 들어왔으면 초대장 목록으로 */
+  function goBack(a) {
+    try {
+      if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+        history.back();
+        return false;
+      }
+    } catch (e) {}
+    return true;
+  }
+</script>
 </body>
 </html>

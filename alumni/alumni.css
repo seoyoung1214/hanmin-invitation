@@ -478,8 +478,19 @@ a { color: inherit; }
 
 /* ── 반응형 ── */
 @media (max-width: 860px) {
-  .roadmap { grid-template-columns: 1fr 1fr; row-gap: 32px; }
+  .roadmap { grid-template-columns: 1fr; row-gap: 0; }
   .roadmap::before { display: none; }
+  .road-step { display: grid; grid-template-columns: 31px 1fr; column-gap: 16px; padding: 0 0 24px; }
+  .road-step:not(:last-child)::after {
+    content: '';
+    position: absolute;
+    left: 15px; top: 31px; bottom: 0;
+    width: 1px;
+    background: var(--border-mid);
+  }
+  .road-num { grid-row: span 4; margin-bottom: 0; align-self: start; }
+  .road-step .tag { justify-self: start; }
+  .road-step .road-link { grid-column: 2; }
 }
 @media (max-width: 720px) {
   body { padding: 24px 12px 40px; }
@@ -496,17 +507,6 @@ a { color: inherit; }
   .credit { padding-left: 24px; padding-right: 24px; }
 }
 @media (max-width: 480px) {
-  .roadmap { grid-template-columns: 1fr; row-gap: 0; }
-  .road-step { display: grid; grid-template-columns: 31px 1fr; column-gap: 16px; padding: 0 0 24px; }
-  .road-step:not(:last-child)::after {
-    content: '';
-    position: absolute;
-    left: 15px; top: 31px; bottom: 0;
-    width: 1px;
-    background: var(--border-mid);
-  }
-  .road-num { grid-row: span 4; margin-bottom: 0; align-self: start; }
-  .road-step .tag { justify-self: start; }
   .title { font-size: 27px; }
 }
 
@@ -643,7 +643,6 @@ a { color: inherit; }
   transition: color 0.25s ease;
 }
 .road-link:hover { color: var(--gold-bright); }
-@media (max-width: 480px) { .road-step .road-link { grid-column: 2; } }
 
 /* ── 운영진 약력 ── */
 .member { display: flex; flex-direction: column; }

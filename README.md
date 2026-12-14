@@ -11,7 +11,8 @@ hanmin-invitation/
 ├── logo.png            # 공용 로고
 └── invitation/
     ├── 1st.html        # 제1회 초대장
-    └── 2nd.html        # 제2회 초대장
+    ├── 2nd.html        # 제2회 초대장
+    └── 3rd.html        # 제3회 초대장 (Home Coming Day)
 ```
 
 ## 초대장 목록
@@ -20,6 +21,7 @@ hanmin-invitation/
 |------|------|------|------|------|
 | 제1회 | 2026. 04. 24 (금) | 19:45 입장 · 20:00 ~ 22:30 | 서울살롱 (신촌) | [invitation/1st.html](invitation/1st.html) |
 | 제2회 | 2026. 07. 31 (금) | 20:00 ~ 22:30 | 서울살롱 (신촌) | [invitation/2nd.html](invitation/2nd.html) |
+| 제3회 | 2027. 02. 20 (토) | 추후 안내 | 한민고등학교 백마관 | [invitation/3rd.html](invitation/3rd.html) |
 
 ## 미리보기
 
@@ -28,6 +30,7 @@ hanmin-invitation/
 - 목차 : `https://seoyoung1214.github.io/hanmin-invitation/`
 - 제1회 : `https://seoyoung1214.github.io/hanmin-invitation/invitation/1st.html`
 - 제2회 : `https://seoyoung1214.github.io/hanmin-invitation/invitation/2nd.html`
+- 제3회 : `https://seoyoung1214.github.io/hanmin-invitation/invitation/3rd.html`
 
 ## 새 초대장 추가하기
 

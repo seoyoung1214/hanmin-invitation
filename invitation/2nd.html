@@ -782,12 +782,35 @@
       .time-val { font-size: 20px; }
       .time-cell { padding: 16px 10px; }
     }
+    /* ── 뒤로가기 ── */
+    .back-link {
+      position: absolute;
+      top: 18px;
+      left: 20px;
+      z-index: 2;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 4px;
+      font-size: 11px;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      text-decoration: none;
+      transition: color 0.25s ease;
+    }
+    .intro-text { text-align: center; }
+    .back-link:hover { color: var(--gold-bright); }
+    .back-link svg { width: 12px; height: 12px; fill: none; stroke: currentColor; stroke-width: 2; }
   </style>
 </head>
 <body>
 <div class="card">
   <div class="top-accent-thick"></div>
   <div class="top-accent"></div>
+  <a class="back-link" href="../alumni/invitations.html" onclick="return goBack(this)">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
+    초대장 목록
+  </a>
 
   <div class="header">
     <div class="emblem">
@@ -823,11 +846,9 @@
 
     <div class="intro-block">
       <p class="intro-text">
-        이번 모임은 단순한 친목을 넘어, 서로의 커리어와 고민을 공유하고
-        함께 성장하는 <em style="color: var(--gold-mid); font-style: normal;">'한민고 총동문회'</em>의
-        초석을 다지는 소중한 시간입니다. 우리만의 끈끈한 네트워크를 통해
-        새로운 영감을 얻고, 각자의 영역에서 활약하고 있는 동문들과
-        깊이 있는 교류를 나누어 봐요!
+        이번 모임은 단순한 친목을 넘어, 서로의 커리어와 고민을 공유하고 함께 성장하는 <em style="color: var(--gold-mid); font-style: normal;">'한민고 총동문회'</em>의 초석을 다지는 소중한 시간입니다.<br>
+        우리만의 끈끈한 네트워크를 통해 새로운 영감을 얻고,<br>
+        각자의 영역에서 활약하고 있는 동문들과 깊이 있는 교류를 나누어 봐요!
       </p>
     </div>
 
@@ -964,6 +985,18 @@
       btn.textContent = '복사 완료';
       setTimeout(() => { btn.textContent = original; }, 1500);
     });
+  }
+</script>
+<script>
+  /* 이 사이트 안에서 들어왔으면 이전 페이지로, 링크로 바로 들어왔으면 초대장 목록으로 */
+  function goBack(a) {
+    try {
+      if (document.referrer && new URL(document.referrer).origin === location.origin && history.length > 1) {
+        history.back();
+        return false;
+      }
+    } catch (e) {}
+    return true;
   }
 </script>
 </body>
