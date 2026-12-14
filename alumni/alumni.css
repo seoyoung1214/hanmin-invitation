@@ -488,8 +488,7 @@ a { color: inherit; }
   .hero { grid-template-columns: 1fr; padding: 48px 24px; text-align: center; }
   .hero::after { left: 24px; right: 24px; }
   .eyebrow-wrap { justify-content: center; }
-  .hero-emblem { order: -1; }
-  .emblem-ring { width: 180px; }
+  .hero-emblem { display: none; }
   .title { font-size: 30px; }
   .section { padding: 44px 24px; }
   .section + .section::before { left: 24px; right: 24px; }
