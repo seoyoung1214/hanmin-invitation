@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>동문회 조직 · 한민고등학교 총동문회</title>
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="ko_KR" />
+  <meta property="og:title" content="동문회 조직 · 한민고등학교 총동문회" />
+  <meta property="og:description" content="한민고등학교 총동문회 운영진 소개" />
+  <meta property="og:image" content="https://seoyoung1214.github.io/hanmin-invitation/alumni-logo.png" />
+  <meta property="og:url" content="https://seoyoung1214.github.io/hanmin-invitation/alumni/organization.html" />
+  <meta name="description" content="한민고등학교 총동문회 운영진 소개" />
+  <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&family=Noto+Sans+KR:wght@300;400;500&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="alumni.css" />
+</head>
+<body>
+<div class="card">
+  <div class="top-accent-thick"></div>
+  <div class="top-accent"></div>
+
+  <!-- 상단 메뉴 -->
+  <nav class="nav">
+    <a class="brand" href="./">
+      <img src="../alumni-logo.png" alt="한민고등학교 총동문회 로고" />
+      <span>
+        <span class="brand-en">Hanmin Alumni</span>
+        <span class="brand-ko">한민고등학교 총동문회</span>
+      </span>
+    </a>
+    <ul class="nav-links">
+      <li><a href="./#roadmap">창립 준비</a></li>
+      <li><a href="organization.html" aria-current="page">조직</a></li>
+      <li><a href="./#now">참여하기</a></li>
+      <li><a href="./#faq">자주 묻는 질문</a></li>
+    </ul>
+  </nav>
+
+  <!-- 페이지 제목 -->
+  <header class="page-hero">
+    <p class="breadcrumb"><a href="./">총동문회</a><span>/</span><span>조직</span></p>
+    <div class="eyebrow-wrap">
+      <div class="eyebrow-line"></div>
+      <span class="eyebrow">Organization</span>
+      <div class="eyebrow-line right"></div>
+    </div>
+    <h1 class="title">동문회 조직</h1>
+    <p class="tagline">
+      동문회를 함께 꾸려 갈 사람들을 소개합니다.<br>
+      운영진과 역할이 확정되면 <em>이곳에 바로 안내할게요</em>
+    </p>
+  </header>
+
+  <!-- 운영진 -->
+  <section class="section" id="members">
+    <p class="section-label">Members</p>
+    <h2 class="section-title">운영진</h2>
+    <div class="member-grid" id="member-grid"></div>
+  </section>
+
+  <!-- 기수 대표 -->
+  <section class="section" id="reps">
+    <p class="section-label">Class Representatives</p>
+    <h2 class="section-title">기수별 대표</h2>
+    <div id="rep-area"></div>
+  </section>
+
+  <!-- 참여 안내 -->
+  <section class="section">
+    <div class="action-grid">
+      <a class="action-item" href="./#faq">
+        <p class="action-en">Get Involved</p>
+        <p class="action-name">운영에 참여하고 싶다면</p>
+        <p class="action-sub">창립 준비와 운영에 참여하는 방법은 추후 안내할게요.</p>
+        <span class="action-arrow">→</span>
+      </a>
+      <a class="action-item" href="./#roadmap">
+        <p class="action-en">Roadmap</p>
+        <p class="action-name">창립까지의 과정</p>
+        <p class="action-sub">운영진 구성부터 창립총회까지 준비 현황을 확인하세요.</p>
+        <span class="action-arrow">→</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="bottom-accent"></div>
+  <div class="credit">
+    <p class="credit-text">© 2026 · Design &amp; Development by Seoyoung Kim</p>
+  </div>
+</div>
+
+<script>
+  /* ════════════════════════════════════════
+     ✏️ 여기만 고치면 돼요
+     - name을 채우면 카드에 이름이 나와요. 비워 두면 "선임 예정"으로 보여요.
+     - photo에 사진 경로를 넣으면 이니셜 대신 사진이 나와요. 예: '../images/president.jpg'
+     - school에는 다니는(졸업한) 학교, work에는 지금 일하는 곳을 넣어요.
+       예: school: '○○대학교 경영학과', work: '○○회사'
+       비워 둔 칸은 화면에 나오지 않아요.
+     - 역할을 추가하거나 지우려면 줄을 추가·삭제하세요.
+     ════════════════════════════════════════ */
+  const MEMBERS = [
+    { role: 'President',      roleKo: '회장',     name: '', cohort: '', intro: '', school: '', work: '', photo: '' },
+    { role: 'Vice President', roleKo: '부회장',   name: '', cohort: '', intro: '', school: '', work: '', photo: '' },
+    { role: 'Secretariat',    roleKo: '사무국장', name: '', cohort: '', intro: '', school: '', work: '', photo: '' },
+    { role: 'Planning',       roleKo: '기획',     name: '', cohort: '', intro: '', school: '', work: '', photo: '' },
+    { role: 'Communication',  roleKo: '홍보',     name: '', cohort: '', intro: '', school: '', work: '', photo: '' },
+    { role: 'Audit',          roleKo: '감사',     name: '', cohort: '', intro: '', school: '', work: '', photo: '' },
+  ];
+
+  /* 기수 대표: 예) { cohort: '1기', name: '홍길동' } */
+  const CLASS_REPS = [];
+
+  /* ── 아래는 화면을 그리는 코드예요 ── */
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+  function renderMembers(list) {
+    document.getElementById('member-grid').innerHTML = list.map(memberCard).join('');
+  }
+
+  function memberCard(m) {
+    const vacant = !m.name;
+    const career = [['학교', m.school], ['직장', m.work]].filter(([, v]) => v && String(v).trim());
+    const avatar = m.photo
+      ? `<img src="${esc(m.photo)}" alt="${esc(m.name)}" />`
+      : (vacant ? '—' : esc(m.name.trim().charAt(0)));
+    return `
+      <article class="member${vacant ? ' vacant' : ''}">
+        <div class="avatar">${avatar}</div>
+        <p class="member-role">${esc(m.role)}</p>
+        <p class="member-name">${vacant ? `${esc(m.roleKo)} · 선임 예정` : `${esc(m.roleKo)} ${esc(m.name)}`}</p>
+        ${m.cohort ? `<p class="member-cohort">${esc(m.cohort)}</p>` : ''}
+        ${m.intro ? `<p class="member-intro">${esc(m.intro)}</p>` : ''}
+        ${career.length ? `
+        <dl class="member-career">
+          ${career.map(([k, v]) => `<div><dt>${k}</dt><dd>${esc(v)}</dd></div>`).join('')}
+        </dl>` : ''}
+      </article>`;
+  }
+
+  renderMembers(MEMBERS);
+
+  document.getElementById('rep-area').innerHTML = CLASS_REPS.length
+    ? `<div class="rep-grid">${CLASS_REPS.map(r => `
+        <div class="rep"><span class="rep-cohort">${esc(r.cohort)}</span><span class="rep-name">${esc(r.name)}</span></div>`).join('')}</div>`
+    : `<p class="empty-note">기수별 대표는 <em>운영진 구성 이후</em> 기수마다 정해서 안내할게요.</p>`;
+</script>
+</body>
+</html>
